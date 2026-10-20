@@ -1,0 +1,128 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <title>GTA Online — Guia</title>
+</head>
+
+<body id="top">
+
+    <header>
+        <h1>GTA Online — Guia</h1>
+
+        <nav class="nav-container">
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+                ☰
+            </label>
+
+            <div class="menu">
+
+                <a href="index.html">Início</a>
+
+                <div class="dropdown">
+                    <a href="#">Guias ▾</a>
+
+                    <div class="dropdown-menu">
+                        <a href="dinheiro.html">Dinheiro</a>
+                        <a href="veiculos.html">Veículos</a>
+                        <a href="armas.html">Armas</a>
+                        <a href="conteudo.html">Conteúdo</a>
+                    </div>
+                </div>
+
+                <a href="#contato">Contato</a>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section>
+            <h2>Bem-vindo ao Guia de GTA Online</h2>
+
+            <img class="imagem-principal" src="imagem/gta-online.jpg" alt="Imagem de destaque do GTA Online">
+
+            <p>
+                Este guia foi criado para ajudar jogadores a entender melhor o mundo de GTA Online,
+                oferecendo dicas sobre como ganhar dinheiro, adquirir veículos, armas e explorar
+                o conteúdo do jogo.
+            </p>
+        </section>
+
+        <section>
+            <h2>Seções do Guia</h2>
+
+            <span class="badge">Guia atualizado</span>
+
+            <ul class="lista-guias">
+                <li><a href="dinheiro.html">Como ganhar dinheiro</a></li>
+                <li><a href="veiculos.html">Guia de veículos</a></li>
+                <li><a href="armas.html">Guia de armas</a></li>
+                <li><a href="conteudo.html">Explorando o conteúdo do jogo</a></li>
+            </ul>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+
+            <form class="formulario-contato">
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem"></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+
+            </form>
+
+            <div class="alerta">
+                <strong>Atenção:</strong> confira seus dados antes de enviar a mensagem.
+            </div>
+
+            <div class="toast mostrar">
+                Mensagem enviada com sucesso!
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>Créditos</h2>
+
+        <p>
+            Este guia foi criado para ajudar os jogadores do GTA Online
+            a explorar o jogo e maximizar sua experiência.
+        </p>
+
+        <h3>Desenvolvedor</h3>
+
+        <p>Desenvolvido por: [Seu Nome]</p>
+
+        <a href="#top">Voltar ao topo</a>
+    </footer>
+
+</body>
+
+</html>
+```
+
+**Agora substitua seu `index.html` inteiro por esse código**, salve com `Ctrl + S` e atualize com `Ctrl + F5`.
+
+O Toast deverá aparecer no **canto inferior direito**, enquanto o alerta ficará dentro do conteúdo da página.
