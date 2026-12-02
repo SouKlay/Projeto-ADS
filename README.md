@@ -9,6 +9,10 @@ Repositório com os projetos que venho desenvolvendo durante o curso de **Análi
 | [🎮 GTA Online — Guia](Projetos/GTA-Online-Guia/FrontEnd) | Site responsivo com guias de dinheiro, veículos, armas e conteúdo do jogo, com menu mobile e formulário de contato validado | HTML, CSS, JavaScript |
 | [🐍 Exercícios em Python](Projetos/Python) | Programas de terminal para praticar lógica: média de aluno, calculadora de médias, metas financeiras e cadastro | Python |
 
+## 🌐 Demonstração
+
+🔗 **[Acessar o Guia GTA Online no ar](https://souklay.github.io/Projeto-ADS/Projetos/GTA-Online-Guia/FrontEnd/HTML/)**
+
 ## 🗂️ Estrutura
 
 ```
