@@ -4,51 +4,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eventos, atualizações e expansões do GTA Online.">
 
-    <link rel="stylesheet" href="../CSS/style.css">
-    
     <title>GTA Online — Conteúdo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <script src="../JS/Script.js" defer></script>
 </head>
 
-<body id="top">
+<body>
 
-    <header>
-        <h1>GTA Online — Guia</h1>
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="index.html" class="logo">GTA <span>Online</span> Guia</a>
 
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="dinheiro.html">Dinheiro</a>
-            <a href="veiculos.html">Veículos</a>
-            <a href="armas.html">Armas</a>
-            <a href="conteudo.html">Conteúdo</a>
-        </nav>
+            <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">☰</button>
+
+            <nav id="menu" class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="dinheiro.html">Dinheiro</a>
+                <a href="veiculos.html">Veículos</a>
+                <a href="armas.html">Armas</a>
+                <a href="conteudo.html">Conteúdo</a>
+                <a href="index.html#contato">Contato</a>
+            </nav>
+        </div>
     </header>
 
     <main>
 
-        <section>
-            <h2>Conteúdo adicional</h2>
+        <section class="hero">
+            <div class="container">
+                <span class="badge">Guia</span>
+                <h1><span class="destaque">Conteúdo</span> adicional</h1>
+                <p>Explore o conteúdo adicional do GTA Online, incluindo eventos, atualizações e expansões.</p>
+            </div>
+        </section>
 
-            <p>Explore o conteúdo adicional do GTA Online, incluindo eventos, atualizações e DLCs.</p>
+        <section class="secao">
+            <div class="container">
+                <div class="secao-titulo">
+                    <h2>Novidades</h2>
+                </div>
 
-            <h3>Eventos</h3>
-            <p>Os eventos são oportunidades para ganhar recompensas exclusivas e participar de atividades especiais no jogo.</p>
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">📅</div>
+                        <h3>Eventos</h3>
+                        <p>Os eventos são oportunidades para ganhar recompensas exclusivas e participar de atividades especiais no jogo.</p>
+                        <ul>
+                            <li>Bônus de dinheiro e RP</li>
+                            <li>Descontos em veículos e propriedades</li>
+                            <li>Roupas e itens exclusivos</li>
+                        </ul>
+                    </article>
 
-            <h3>Atualizações</h3>
-            <p>As atualizações trazem novos conteúdos, correções de bugs e melhorias na jogabilidade.</p>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">🔄</div>
+                        <h3>Atualizações</h3>
+                        <p>As atualizações trazem novos conteúdos, correções de bugs e melhorias na jogabilidade.</p>
+                        <ul>
+                            <li>Novos modos de jogo</li>
+                            <li>Ajustes de equilíbrio</li>
+                            <li>Correções de problemas</li>
+                        </ul>
+                    </article>
 
-            <h3>DLCs</h3>
-            <p>Os DLCs oferecem novas missões, veículos, armas e muito mais, expandindo a experiência do jogo.</p>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">📦</div>
+                        <h3>Expansões</h3>
+                        <p>As expansões oferecem novas missões, veículos, armas e muito mais, ampliando a experiência do jogo.</p>
+                        <ul>
+                            <li>Novos golpes e histórias</li>
+                            <li>Novas propriedades e negócios</li>
+                            <li>Novos veículos e armas</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+                <aside class="dica">
+                    <span class="dica-icone" aria-hidden="true">💡</span>
+                    <p><strong>Dica:</strong> as expansões do GTA Online são gratuitas para quem já tem o jogo. Basta atualizar para ter acesso ao novo conteúdo.</p>
+                </aside>
+            </div>
         </section>
 
     </main>
 
-    <footer>
-        <h2>Créditos</h2>
-        <p>Este guia foi criado para ajudar os jogadores do GTA Online a explorar o jogo e maximizar sua experiência.</p>
-        <h3>Desenvolvedor</h3>
-        <p>Desenvolvido por: [Seu Nome]</p>
-        <a href="#top">Voltar ao topo</a>
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div>
+                <h2>GTA <span class="destaque">Online</span> Guia</h2>
+                <p>
+                    Este guia foi criado para ajudar os jogadores do GTA Online a explorar
+                    o jogo e aproveitar ao máximo a experiência em Los Santos.
+                </p>
+            </div>
+
+            <div>
+                <h2>Guias</h2>
+                <ul>
+                    <li><a href="dinheiro.html">Dinheiro</a></li>
+                    <li><a href="veiculos.html">Veículos</a></li>
+                    <li><a href="armas.html">Armas</a></li>
+                    <li><a href="conteudo.html">Conteúdo</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>Créditos</h2>
+                <ul>
+                    <li>Desenvolvido por: [Seu Nome]</li>
+                    <li><a href="index.html#contato">Fale conosco</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="rodape-base">
+            <p>© <span id="ano">2026</span> GTA Online Guia · Site de fã, sem vínculo com a Rockstar Games.</p>
+        </div>
     </footer>
 
 </body>

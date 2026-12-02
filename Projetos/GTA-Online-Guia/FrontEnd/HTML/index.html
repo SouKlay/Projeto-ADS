@@ -1,128 +1,172 @@
-```html
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="stylesheet" href="../CSS/style.css">
+    <meta name="description" content="Guia de GTA Online com dicas de dinheiro, veículos, armas e conteúdo do jogo.">
 
     <title>GTA Online — Guia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <script src="../JS/Script.js" defer></script>
 </head>
 
-<body id="top">
+<body>
 
-    <header>
-        <h1>GTA Online — Guia</h1>
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="index.html" class="logo">GTA <span>Online</span> Guia</a>
 
-        <nav class="nav-container">
+            <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">☰</button>
 
-            <input type="checkbox" id="menu-toggle">
-
-            <label for="menu-toggle" class="menu-icon">
-                ☰
-            </label>
-
-            <div class="menu">
-
+            <nav id="menu" class="menu" aria-label="Menu principal">
                 <a href="index.html">Início</a>
-
-                <div class="dropdown">
-                    <a href="#">Guias ▾</a>
-
-                    <div class="dropdown-menu">
-                        <a href="dinheiro.html">Dinheiro</a>
-                        <a href="veiculos.html">Veículos</a>
-                        <a href="armas.html">Armas</a>
-                        <a href="conteudo.html">Conteúdo</a>
-                    </div>
-                </div>
-
-                <a href="#contato">Contato</a>
-
-            </div>
-
-        </nav>
+                <a href="dinheiro.html">Dinheiro</a>
+                <a href="veiculos.html">Veículos</a>
+                <a href="armas.html">Armas</a>
+                <a href="conteudo.html">Conteúdo</a>
+                <a href="index.html#contato">Contato</a>
+            </nav>
+        </div>
     </header>
 
-    <main class="container">
+    <main>
 
-        <section>
-            <h2>Bem-vindo ao Guia de GTA Online</h2>
+        <section class="hero hero-inicio">
+            <img class="hero-imagem" src="imagem/gta-online.jpg" alt="">
 
-            <img class="imagem-principal" src="imagem/gta-online.jpg" alt="Imagem de destaque do GTA Online">
+            <div class="container">
+                <span class="badge">Guia atualizado</span>
+                <h1>Domine <span class="destaque">Los Santos</span></h1>
+                <p>
+                    Dicas para ganhar dinheiro, escolher os melhores veículos, montar seu arsenal
+                    e acompanhar tudo o que chega ao GTA Online.
+                </p>
 
-            <p>
-                Este guia foi criado para ajudar jogadores a entender melhor o mundo de GTA Online,
-                oferecendo dicas sobre como ganhar dinheiro, adquirir veículos, armas e explorar
-                o conteúdo do jogo.
-            </p>
+                <div class="hero-botoes">
+                    <a href="#guias" class="btn">Explorar guias</a>
+                    <a href="#contato" class="btn btn-contorno">Fale conosco</a>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>Seções do Guia</h2>
+        <section class="secao" id="guias">
+            <div class="container">
+                <div class="secao-titulo">
+                    <h2>Seções do guia</h2>
+                    <p>Escolha um assunto e comece a evoluir no jogo.</p>
+                </div>
 
-            <span class="badge">Guia atualizado</span>
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">💰</div>
+                        <h3>Dinheiro</h3>
+                        <p>Golpes, negócios e missões para encher a conta bancária do seu personagem.</p>
+                        <a href="dinheiro.html" class="card-link">Ver guia →</a>
+                    </article>
 
-            <ul class="lista-guias">
-                <li><a href="dinheiro.html">Como ganhar dinheiro</a></li>
-                <li><a href="veiculos.html">Guia de veículos</a></li>
-                <li><a href="armas.html">Guia de armas</a></li>
-                <li><a href="conteudo.html">Explorando o conteúdo do jogo</a></li>
-            </ul>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">🏎️</div>
+                        <h3>Veículos</h3>
+                        <p>Carros, motos, aviões e helicópteros: o que comprar e quando usar.</p>
+                        <a href="veiculos.html" class="card-link">Ver guia →</a>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">🎯</div>
+                        <h3>Armas</h3>
+                        <p>As armas mais úteis, as versões MK II e os equipamentos de apoio.</p>
+                        <a href="armas.html" class="card-link">Ver guia →</a>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">🎮</div>
+                        <h3>Conteúdo</h3>
+                        <p>Eventos semanais, atualizações e expansões que mudam o jogo.</p>
+                        <a href="conteudo.html" class="card-link">Ver guia →</a>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section id="contato">
-            <h2>Contato</h2>
+        <section class="secao" id="contato">
+            <div class="container contato">
+                <div class="secao-titulo">
+                    <h2>Contato</h2>
+                    <p>
+                        Tem uma dica, encontrou um erro ou quer sugerir um novo guia?
+                        Mande uma mensagem pra gente.
+                    </p>
+                </div>
 
-            <form class="formulario-contato">
+                <form class="formulario-contato" novalidate>
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" autocomplete="name" aria-describedby="erro-nome">
+                        <span class="campo-erro" id="erro-nome"></span>
+                    </div>
 
-                <label for="nome">Nome:</label>
-                <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="nome@email.com" autocomplete="email" aria-describedby="erro-email">
+                        <span class="campo-erro" id="erro-email"></span>
+                    </div>
 
-                <label for="email">E-mail:</label>
-                <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" aria-describedby="erro-mensagem contador"></textarea>
+                        <span class="contador" id="contador">0/500</span>
+                        <span class="campo-erro" id="erro-mensagem"></span>
+                    </div>
 
-                <label for="mensagem">Mensagem:</label>
-                <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem"></textarea>
-
-                <button type="submit">Enviar mensagem</button>
-
-            </form>
-
-            <div class="alerta">
-                <strong>Atenção:</strong> confira seus dados antes de enviar a mensagem.
+                    <button type="submit" class="btn">Enviar mensagem</button>
+                </form>
             </div>
-
-            <div class="toast mostrar">
-                Mensagem enviada com sucesso!
-            </div>
-
         </section>
 
     </main>
 
-    <footer>
-        <h2>Créditos</h2>
+    <div class="toast" role="status" aria-live="polite"></div>
 
-        <p>
-            Este guia foi criado para ajudar os jogadores do GTA Online
-            a explorar o jogo e maximizar sua experiência.
-        </p>
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div>
+                <h2>GTA <span class="destaque">Online</span> Guia</h2>
+                <p>
+                    Este guia foi criado para ajudar os jogadores do GTA Online a explorar
+                    o jogo e aproveitar ao máximo a experiência em Los Santos.
+                </p>
+            </div>
 
-        <h3>Desenvolvedor</h3>
+            <div>
+                <h2>Guias</h2>
+                <ul>
+                    <li><a href="dinheiro.html">Dinheiro</a></li>
+                    <li><a href="veiculos.html">Veículos</a></li>
+                    <li><a href="armas.html">Armas</a></li>
+                    <li><a href="conteudo.html">Conteúdo</a></li>
+                </ul>
+            </div>
 
-        <p>Desenvolvido por: [Seu Nome]</p>
+            <div>
+                <h2>Créditos</h2>
+                <ul>
+                    <li>Desenvolvido por: [Seu Nome]</li>
+                    <li><a href="index.html#contato">Fale conosco</a></li>
+                </ul>
+            </div>
+        </div>
 
-        <a href="#top">Voltar ao topo</a>
+        <div class="rodape-base">
+            <p>© <span id="ano">2026</span> GTA Online Guia · Site de fã, sem vínculo com a Rockstar Games.</p>
+        </div>
     </footer>
 
 </body>
 
 </html>
-```
-
-**Agora substitua seu `index.html` inteiro por esse código**, salve com `Ctrl + S` e atualize com `Ctrl + F5`.
-
-O Toast deverá aparecer no **canto inferior direito**, enquanto o alerta ficará dentro do conteúdo da página.
