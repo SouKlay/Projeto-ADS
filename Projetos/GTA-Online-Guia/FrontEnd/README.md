@@ -6,6 +6,10 @@ Site informativo e responsivo com guias para jogadores de GTA Online, feito com 
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
+## 🌐 Acesse online
+
+🔗 **[https://souklay.github.io/Projeto-ADS/Projetos/GTA-Online-Guia/FrontEnd/HTML/](https://souklay.github.io/Projeto-ADS/Projetos/GTA-Online-Guia/FrontEnd/HTML/)**
+
 ## 📄 Páginas
 
 - **Início**: apresentação do guia, cards de navegação e formulário de contato
